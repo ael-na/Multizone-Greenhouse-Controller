@@ -136,7 +136,7 @@ To view waveforms, a VCD dump can be added to the testbench and opened using GTK
 
 ### System Block Diagram
 
-![Greenhouse Controller Block Diagram](docs/schematic.png)
+![Greenhouse Controller Block Diagram](docs/schematic_greenhouse.png)
 
 ### Simulation Waveform
 
