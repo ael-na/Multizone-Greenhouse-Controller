@@ -132,4 +132,19 @@ To view waveforms, a VCD dump can be added to the testbench and opened using GTK
 
 ## Project Documentation
 
+## Design and Simulation Evidence
+
+### System Block Diagram
+
+![Greenhouse Controller Block Diagram](docs/block_diagram.png)
+
+### Simulation Waveform
+
+![Greenhouse Controller Simulation](docs/simulation_waveform.png)
+
+### Project Documentation
+
+- [Project Report](docs/project_report.pdf)
+- [Project Presentation](docs/project_presentation.pdf)
+
 Refer to the `docs/` directory for the project report, presentation, design diagrams and simulation evidence.
